@@ -39,7 +39,7 @@ export const common = {
   },
   city: { en: "Tbilisi", ka: "თბილისი" },
   contact: {
-    email: "aidgcec@gmail.com",
+    email: "AID@gxp.ge",
     phone: "+995 544556955",
     phoneHref: "tel:+995 544556955",
     whatsapp: "https://wa.me/995544556955",
